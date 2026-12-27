@@ -1,0 +1,8 @@
+node_modules/
+dist/
+public/daten/
+src/lib/funkkern.wasm
+kern/target/
+__pycache__/
+.venv/
+*.log

@@ -1,0 +1,13 @@
+[package]
+name = "funkkern"
+version = "0.1.0"
+edition = "2024"
+description = "Funkausbreitung im Gelände: ITM (Longley-Rice) und Abdeckungsraster"
+publish = false
+
+[lib]
+crate-type = ["rlib", "cdylib"]
+
+[profile.release]
+lto = true
+codegen-units = 1
